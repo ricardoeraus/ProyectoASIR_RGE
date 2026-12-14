@@ -1,7 +1,7 @@
 ﻿# Portal de Mantenimiento Ferroviario LAV — Proyecto ASIR
 
-*Autor: Ricardo González Eraus  
-*Ciclo: Administración de Sistemas Informáticos en Red (ASIR)
+* Autor: Ricardo González Eraus  
+* Ciclo: Administración de Sistemas Informáticos en Red (ASIR)
 
 ## Descripción
 
