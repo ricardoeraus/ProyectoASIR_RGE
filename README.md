@@ -5,7 +5,8 @@
 
 ## Descripción
 
-Infraestructura desplegada sobre Ubuntu Server que integra un gestor (GLPI) con un portal web diseñado para generar informes de actuación conectado mediante su API REST.  El acceso está protegido mediante VPN de WireGuard, DNS interno con dnsmasq, servidor web de Apache2 sobre HTTPS y cortafuegos nativo UFW.
+Infraestructura desplegada sobre Ubuntu Server que integra un gestor (GLPI) con un portal web diseñado para generar informes de actuación conectado mediante su API REST.  
+ El acceso está protegido mediante VPN de WireGuard, DNS interno con dnsmasq, servidor web de Apache2 sobre HTTPS y cortafuegos nativo UFW.
 
 ## Estructura del Repositorio
 
